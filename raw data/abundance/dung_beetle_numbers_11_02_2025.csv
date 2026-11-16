@@ -1,0 +1,385 @@
+date,time,site,pot,habitat,main_vegetation,species,stage,number,capture
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,3,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,3,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,4,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,2,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,4,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,49,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,12,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,3,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,1,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,2,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,1,1
+11/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,3,1
+11/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,1,1
+11/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,20,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,20,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,40,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,4,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,2,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,4,1
+11/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,2,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,2,1
+11/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,2,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,37,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,7,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,25,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,9,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,38,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,1,1
+11/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,16,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,8,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,20,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,8,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,14,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,5,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,5,1
+11/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,19,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,2,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,23,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,2,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,4,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,1,1
+11/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,1,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,1
+11/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,1,1
+11/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,27,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,4,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,43,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,3,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,69,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,4,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,3,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,3,1
+11/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,17,1
+11/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,17,1
+11/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,30,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,15,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,16,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,3,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,1,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,17,1
+11/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,1,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,10,1
+11/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,1,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,27,1
+11/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,1,1
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,13,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,6,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,12,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,1,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,1,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,1,2
+14/2/25,NA,1,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,1,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,6,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,10,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,7,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,1,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,4,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,2,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,2,2
+14/2/25,NA,2,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,2,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,10,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,8,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,1,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,1,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,3,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,3,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,2,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,3,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,19,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,2,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,10,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,3,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,19,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,4,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,4,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,4,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,16,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,12,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,25,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,11,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,3,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,5,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,5,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,5,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,1,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,12,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,3,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,17,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Adult,17,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Escarabaeus satyrus,Teneral,2,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Adult,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,1,2
+14/2/25,NA,6,1,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,6,2,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,6,3,pans ,Rhizum trichotomum; Vachellia erioloba,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,52,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,6,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,18,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,0,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,30,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,6,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,1,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,13,2
+14/2/25,NA,7,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,2,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,29,2
+14/2/25,NA,7,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,1,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,7,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,57,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,15,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,97,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,16,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Adult,81,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Escarabaeus satyrus,Teneral,13,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Adult,0,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera opaca,Teneral,0,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,0,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Adult,2,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Pachylomera femoralis,Teneral,0,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,15,2
+14/2/25,NA,8,1,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,47,2
+14/2/25,NA,8,2,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Adult,0,2
+14/2/25,NA,8,3,dunes,grasses; vachellia haematoxylon,Scarabaeus proboscideus,Teneral,0,2
