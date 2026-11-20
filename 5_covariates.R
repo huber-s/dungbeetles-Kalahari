@@ -1,8 +1,8 @@
 # Covariate preparation
 # Requires prior execution of:
-  # - Import abundance data
-  # - Import rainfall data 
-  # - Import temperature data
+  # - 1_abundance_data
+  # - 2_rainfall_data 
+  # - 4_temperature_data
 
 library(dplyr)
 library(tidyr)
