@@ -1,6 +1,6 @@
 # Simulation study across scenarios
 # Requires prior execution of:
-# - Simulations_file_1
+# - simulations_file_1
 
 # Input: simulation settings (number of sites, species, surveys, active periods, true parameter values) and MCMC settings
 # Output: one .rds file per replicate in sim_results/runs, containing the simulated data, true values, and posterior estimates
